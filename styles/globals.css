@@ -1,77 +1,79 @@
-@import 'tailwindcss';
-@import 'tw-animate-css';
+@import "tailwindcss";
+@import "tw-animate-css";
 
 @custom-variant dark (&:is(.dark *));
 
 :root {
-  --background: oklch(1 0 0);
-  --foreground: oklch(0.145 0 0);
-  --card: oklch(1 0 0);
-  --card-foreground: oklch(0.145 0 0);
-  --popover: oklch(1 0 0);
-  --popover-foreground: oklch(0.145 0 0);
-  --primary: oklch(0.205 0 0);
-  --primary-foreground: oklch(0.985 0 0);
-  --secondary: oklch(0.97 0 0);
-  --secondary-foreground: oklch(0.205 0 0);
-  --muted: oklch(0.97 0 0);
-  --muted-foreground: oklch(0.556 0 0);
-  --accent: oklch(0.97 0 0);
-  --accent-foreground: oklch(0.205 0 0);
-  --destructive: oklch(0.577 0.245 27.325);
-  --destructive-foreground: oklch(0.577 0.245 27.325);
-  --border: oklch(0.922 0 0);
-  --input: oklch(0.922 0 0);
-  --ring: oklch(0.708 0 0);
-  --chart-1: oklch(0.646 0.222 41.116);
-  --chart-2: oklch(0.6 0.118 184.704);
-  --chart-3: oklch(0.398 0.07 227.392);
-  --chart-4: oklch(0.828 0.189 84.429);
-  --chart-5: oklch(0.769 0.188 70.08);
-  --radius: 0.625rem;
-  --sidebar: oklch(0.985 0 0);
-  --sidebar-foreground: oklch(0.145 0 0);
-  --sidebar-primary: oklch(0.205 0 0);
-  --sidebar-primary-foreground: oklch(0.985 0 0);
-  --sidebar-accent: oklch(0.97 0 0);
-  --sidebar-accent-foreground: oklch(0.205 0 0);
-  --sidebar-border: oklch(0.922 0 0);
-  --sidebar-ring: oklch(0.708 0 0);
+  /* Updated to VKKS STORES spice theme colors */
+  --background: #fffbeb; /* Light beige for backgrounds */
+  --foreground: #4b5563; /* Dark gray for text */
+  --card: #ffffff; /* White for cards */
+  --card-foreground: #4b5563; /* Dark gray for card text */
+  --popover: #ffffff; /* White for popovers */
+  --popover-foreground: #4b5563; /* Dark gray for popover text */
+  --primary: #ea580c; /* Primary orange for CTAs */
+  --primary-foreground: #ffffff; /* White text on primary buttons */
+  --secondary: #f97316; /* Accent orange for secondary actions */
+  --secondary-foreground: #ffffff; /* White text on secondary buttons */
+  --muted: #f9fafb; /* Light gray for muted elements */
+  --muted-foreground: #4b5563; /* Dark gray for muted text */
+  --accent: #f97316; /* Accent color */
+  --accent-foreground: #ffffff; /* White text on accents */
+  --destructive: #c53030; /* Red for destructive actions */
+  --destructive-foreground: #ffffff; /* White text on destructive buttons */
+  --border: #e5e7eb; /* Light gray for borders */
+  --input: #ffffff; /* White for input fields */
+  --ring: rgba(234, 88, 12, 0.5); /* Soft orange for focus rings */
+  --chart-1: #f97316; /* First chart color */
+  --chart-2: #ea580c; /* Second chart color */
+  --chart-3: #4b5563; /* Third chart color */
+  --chart-4: #f9fafb; /* Fourth chart color */
+  --chart-5: #fffbeb; /* Fifth chart color */
+  --radius: 0.5rem; /* Rounded corners for cards and buttons */
+  --sidebar: #ffffff; /* White for sidebar */
+  --sidebar-foreground: #4b5563; /* Dark gray for sidebar text */
+  --sidebar-primary: #fffbeb; /* Light beige for primary sidebar background */
+  --sidebar-primary-foreground: #4b5563; /* Dark gray for primary sidebar text */
+  --sidebar-accent: #ea580c; /* Primary color for sidebar accents */
+  --sidebar-accent-foreground: #ffffff; /* White text on sidebar accents */
+  --sidebar-border: #e5e7eb; /* Light gray for sidebar borders */
+  --sidebar-ring: rgba(234, 88, 12, 0.5); /* Soft orange for sidebar focus */
 }
 
 .dark {
-  --background: oklch(0.145 0 0);
-  --foreground: oklch(0.985 0 0);
-  --card: oklch(0.145 0 0);
-  --card-foreground: oklch(0.985 0 0);
-  --popover: oklch(0.145 0 0);
-  --popover-foreground: oklch(0.985 0 0);
-  --primary: oklch(0.985 0 0);
-  --primary-foreground: oklch(0.205 0 0);
-  --secondary: oklch(0.269 0 0);
-  --secondary-foreground: oklch(0.985 0 0);
-  --muted: oklch(0.269 0 0);
-  --muted-foreground: oklch(0.708 0 0);
-  --accent: oklch(0.269 0 0);
-  --accent-foreground: oklch(0.985 0 0);
-  --destructive: oklch(0.396 0.141 25.723);
-  --destructive-foreground: oklch(0.637 0.237 25.331);
-  --border: oklch(0.269 0 0);
-  --input: oklch(0.269 0 0);
-  --ring: oklch(0.439 0 0);
-  --chart-1: oklch(0.488 0.243 264.376);
-  --chart-2: oklch(0.696 0.17 162.48);
-  --chart-3: oklch(0.769 0.188 70.08);
-  --chart-4: oklch(0.627 0.265 303.9);
-  --chart-5: oklch(0.645 0.246 16.439);
-  --sidebar: oklch(0.205 0 0);
-  --sidebar-foreground: oklch(0.985 0 0);
-  --sidebar-primary: oklch(0.488 0.243 264.376);
-  --sidebar-primary-foreground: oklch(0.985 0 0);
-  --sidebar-accent: oklch(0.269 0 0);
-  --sidebar-accent-foreground: oklch(0.985 0 0);
-  --sidebar-border: oklch(0.269 0 0);
-  --sidebar-ring: oklch(0.439 0 0);
+  /* Updated dark mode colors for spice theme */
+  --background: #1f2937; /* Dark gray for dark mode backgrounds */
+  --foreground: #f9fafb; /* Light gray for dark mode text */
+  --card: #374151; /* Darker gray for dark mode cards */
+  --card-foreground: #f9fafb; /* Light gray for dark mode card text */
+  --popover: #374151; /* Darker gray for dark mode popovers */
+  --popover-foreground: #f9fafb; /* Light gray for dark mode popover text */
+  --primary: #f97316; /* Brighter orange for dark mode primary */
+  --primary-foreground: #1f2937; /* Dark text on primary buttons */
+  --secondary: #ea580c; /* Primary orange for dark mode secondary */
+  --secondary-foreground: #f9fafb; /* Light text on secondary buttons */
+  --muted: #4b5563; /* Medium gray for dark mode muted elements */
+  --muted-foreground: #9ca3af; /* Light gray for dark mode muted text */
+  --accent: #f97316; /* Accent color for dark mode */
+  --accent-foreground: #1f2937; /* Dark text on accents */
+  --destructive: #ef4444; /* Brighter red for dark mode destructive actions */
+  --destructive-foreground: #f9fafb; /* Light text on destructive buttons */
+  --border: #4b5563; /* Medium gray for dark mode borders */
+  --input: #374151; /* Darker gray for dark mode input fields */
+  --ring: rgba(249, 115, 22, 0.5); /* Soft orange for dark mode focus rings */
+  --chart-1: #f97316; /* First chart color for dark mode */
+  --chart-2: #ea580c; /* Second chart color for dark mode */
+  --chart-3: #9ca3af; /* Third chart color for dark mode */
+  --chart-4: #4b5563; /* Fourth chart color for dark mode */
+  --chart-5: #1f2937; /* Fifth chart color for dark mode */
+  --sidebar: #374151; /* Darker gray for dark mode sidebar */
+  --sidebar-foreground: #f9fafb; /* Light gray for dark mode sidebar text */
+  --sidebar-primary: #f97316; /* Bright orange for dark mode primary sidebar */
+  --sidebar-primary-foreground: #1f2937; /* Dark text on primary sidebar */
+  --sidebar-accent: #4b5563; /* Medium gray for dark mode sidebar accents */
+  --sidebar-accent-foreground: #f9fafb; /* Light text on sidebar accents */
+  --sidebar-border: #4b5563; /* Medium gray for dark mode sidebar borders */
+  --sidebar-ring: rgba(249, 115, 22, 0.5); /* Soft orange for dark mode sidebar focus */
 }
 
 @theme inline {
