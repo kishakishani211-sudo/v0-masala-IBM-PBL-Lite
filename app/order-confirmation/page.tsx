@@ -1,0 +1,15 @@
+import { OrderConfirmation } from "@/components/order-confirmation"
+import { Header } from "@/components/header"
+import { Footer } from "@/components/footer"
+
+export default function OrderConfirmationPage() {
+  return (
+    <div className="min-h-screen">
+      <Header />
+      <main className="container mx-auto px-4 py-8">
+        <OrderConfirmation />
+      </main>
+      <Footer />
+    </div>
+  )
+}
